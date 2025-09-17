@@ -10,7 +10,7 @@
 
 # production
 /build
-/dist # If you're using a different build output directory
+/dist 
 
 # misc
 .DS_Store # macOS specific

@@ -7,7 +7,7 @@ export default function Main() {
 
    
 
-    const [ingredients, setIngredients] = useState(["chicken", "all the main spices", "curd", "flour"])
+    const [ingredients, setIngredients] = useState([])
 
     const [recipie, setRecipie] = useState("")
 
